@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "project_id": "wsprrypi",
+  "generation": 1,
+  "published_at": "2026-08-17T15:33:43Z",
+  "expires_at": "2026-11-15T15:33:43Z",
+  "status": "active",
+  "minimum_client_protocol": 1,
+  "minimum_upload_version": "3.2.0",
+  "request_url": "https://www.dropbox.com/request/d37kpg0m8qrtlvghvgyh",
+  "release_url": "https://github.com/WsprryPi/WsprryPi/releases/latest",
+  "user_message": null,
+  "bundle_encryption_key_id": "wsprrypi-bundle-2026-01"
+}
