@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
   "project_id": "wsprrypi",
-  "generation": 4,
-  "published_at": "2026-12-16T19:06:30Z",
-  "expires_at": "2026-12-17T20:18:00Z",
-  "status": "disabled",
+  "generation": 5,
+  "published_at": "2026-12-16T23:42:54Z",
+  "expires_at": "2026-12-17T01:20:00Z",
+  "status": "active",
   "minimum_client_protocol": 1,
-  "minimum_upload_version": "3.2.0",
+  "minimum_upload_version": "4.0.0-rc.3.gatej.1",
+  "issue_upload_origin": "https://support.wsprrypi.net",
+  "request_url": "https://www.dropbox.com/request/d37kpg0m8qrtlvghvgyh",
   "release_url": "https://github.com/WsprryPi/WsprryPi/releases/latest",
-  "user_message": "Private submission is temporarily disabled. Keep diagnostic exports local.",
+  "user_message": "Maintainer verification only. Keep local diagnostic copies.",
   "bundle_encryption_key_id": "wsprrypi-bundle-2026-01"
 }
