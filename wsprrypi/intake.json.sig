@@ -2,5 +2,5 @@
   "schema_version": 1,
   "algorithm": "Ed25519",
   "key_id": "wsprrypi-intake-2026-01",
-  "signature": "RYPI9cX1gTEQcWhj-9mLDrTbTdg8RXpOjt7UvxplT-AULzVwiN8zB7-b-SM99yvhmHA6C5LevPnodf6A290GDg"
+  "signature": "WbgiihWlDb0QnQOjb-P6CxeSelM7OU1e03KSdjg_L1SLks3wz8c_tO2ybVUjduCzWPI4YzbjgZ6HS6Cz4EzCAQ"
 }
